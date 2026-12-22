@@ -1,0 +1,91 @@
+meta:
+  author: ADMIN-jhumphreys
+  version: 1
+
+units:
+  a: 18
+  u: 0
+  $default_width: 18
+  $default_height: 18
+  $default_padding: 4
+  $default_spread: 19
+  $default_stagger: 0
+  $default_splay: 0
+
+points:
+  zones:
+    left:
+      columns:
+        col1:
+          key:
+            origin: [0, 0]
+            spread: 19
+            stagger: 0
+          rows:
+            r1:
+            r2:
+            r3:
+        col2:
+          key:
+            origin: [28, 6]
+            spread: 19
+            stagger: 6
+          rows:
+            r1:
+            r2:
+            r3:
+        thumb:
+          key:
+            origin: [48, 18]
+            spread: 15
+            stagger: 0
+          rows:
+            t1:
+    right:
+      anchor:
+        ref: left_col1_r1
+        shift: [180, 0]
+      columns:
+        col1:
+          key:
+            origin: [0, 0]
+            spread: 19
+            stagger: 0
+          rows:
+            r1:
+            r2:
+            r3:
+        col2:
+          key:
+            origin: [28, 6]
+            spread: 19
+            stagger: 6
+          rows:
+            r1:
+            r2:
+            r3:
+        thumb:
+          key:
+            origin: [48, 18]
+            spread: 15
+            stagger: 0
+          rows:
+            t1:
+
+outlines:
+  export:
+    - what: rectangle
+      where: true
+      size: [260, 120]
+
+cases:
+  export:
+    - name: export
+      extrude: 2
+
+pcbs:
+  export:
+    outlines:
+      board:
+        outline: export
+        layer: Edge.Cuts
